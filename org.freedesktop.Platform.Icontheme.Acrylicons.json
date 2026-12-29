@@ -8,15 +8,16 @@
   "separate-locales": false,
   "appstream-compose": false,
   "build-options": {
-    "prefix": "/usr/share/runtime/share/icons/Acrylicons"
+    "prefix": "/usr/share/runtime"
   },
   "modules": [
     {
       "name": "acrylicons",
       "buildsystem": "simple",
       "build-commands": [
-        "cp -r acrylicons/* $FLATPAK_DEST/",
-        "sed -i 's/Inherits=breeze-dark/Inherits=hicolor,breeze-dark/' $FLATPAK_DEST/index.theme"
+        "mkdir -p $FLATPAK_DEST/share/icons/Acrylicons",
+        "cp -r acrylicons/* $FLATPAK_DEST/share/icons/Acrylicons/",
+        "sed -i 's/Inherits=breeze-dark/Inherits=hicolor,breeze-dark/' $FLATPAK_DEST/share/icons/Acrylicons/index.theme"
       ],
       "sources": [
         {
