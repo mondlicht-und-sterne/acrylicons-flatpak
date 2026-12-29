@@ -6,7 +6,7 @@
   "sdk": "org.freedesktop.Sdk",
   "build-extension": true,
   "separate-locales": false,
-  "appstream-compose": false,
+  "appstream-compose": true,
   "build-options": {
     "prefix": "/usr/share/runtime"
   },
@@ -17,13 +17,18 @@
       "build-commands": [
         "mkdir -p $FLATPAK_DEST/share/icons/Acrylicons",
         "cp -r acrylicons/* $FLATPAK_DEST/share/icons/Acrylicons/",
-        "sed -i 's/Inherits=breeze-dark/Inherits=hicolor,breeze-dark/' $FLATPAK_DEST/share/icons/Acrylicons/index.theme"
+        "sed -i 's/Inherits=breeze-dark/Inherits=hicolor,breeze-dark/' $FLATPAK_DEST/share/icons/Acrylicons/index.theme",
+        "install -Dm644 org.freedesktop.Platform.Icontheme.Acrylicons.metainfo.xml $FLATPAK_DEST/share/metainfo/org.freedesktop.Platform.Icontheme.Acrylicons.metainfo.xml"
       ],
       "sources": [
         {
           "type": "git",
           "url": "https://codeberg.org/mondstern/Acrylicons.git",
           "branch": "main"
+        },
+        {
+          "type": "file",
+          "path": "org.freedesktop.Platform.Icontheme.Acrylicons.metainfo.xml"
         }
       ]
     }
