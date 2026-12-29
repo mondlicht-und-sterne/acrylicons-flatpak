@@ -23,7 +23,7 @@ jobs:
       - uses: andyholmes/flatter@main
         with:
           files: |
-            org.freedesktop.Platform.Icontheme.Acrylicons.yml
+            org.freedesktop.Platform.Icontheme.Acrylicons.json
           arch: x86_64
           upload-pages-artifact: true
   deploy:
