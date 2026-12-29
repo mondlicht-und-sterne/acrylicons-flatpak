@@ -2,6 +2,7 @@
   "id": "org.freedesktop.Platform.Icontheme.Acrylicons",
   "runtime": "org.freedesktop.Platform",
   "runtime-version": "25.08",
+  "branch": "1.0",
   "sdk": "org.freedesktop.Sdk",
   "build-extension": true,
   "separate-locales": false,
