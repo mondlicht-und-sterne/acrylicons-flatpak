@@ -16,7 +16,7 @@ jobs:
   flatter:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/andyholmes/flatter/gnome:master
+      image: ghcr.io/andyholmes/flatter/freedesktop:25.08
       options: --privileged
     steps:
       - uses: actions/checkout@v4
