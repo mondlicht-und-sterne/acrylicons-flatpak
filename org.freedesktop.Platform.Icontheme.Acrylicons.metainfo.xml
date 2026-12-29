@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="addon">
+  <id>org.freedesktop.Platform.Icontheme.Acrylicons</id>
+  <extends>org.freedesktop.Platform</extends>
+  <name>Acrylicons</name>
+  <summary>Hand-painted acrylic icons for your Linux desktop</summary>
+  <description>
+    <p>Acrylicons replaces app icons with photographs of real acrylic paintings by mondstern. Every icon is painted by hand, so no two look exactly alike.</p>
+  </description>
+  <developer id="org.codeberg.mondstern">
+    <name>mondstern</name>
+  </developer>
+  <url type="homepage">https://codeberg.org/mondstern/Acrylicons</url>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/mondlicht-und-sterne/acrylicons-flatpak/main/screenshot.png</image>
+    </screenshot>
+  </screenshots>
+  <releases>
+    <release version="5.0" date="2026-12-29"/>
+  </releases>
+</component>
