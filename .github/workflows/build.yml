@@ -20,12 +20,19 @@ jobs:
       options: --privileged
     steps:
       - uses: actions/checkout@v4
+      - name: Setup GPG
+        id: gpg
+        uses: crazy-max/ghaction-import-gpg@v7
+        with:
+          gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}
+          passphrase: ${{ secrets.GPG_PASSPHRASE }}
       - uses: andyholmes/flatter@main
         with:
           files: |
             org.freedesktop.Platform.Icontheme.Acrylicons.json
           arch: x86_64
           upload-pages-artifact: true
+          gpg-sign: ${{ steps.gpg.outputs.fingerprint }}
   deploy:
     needs: flatter
     runs-on: ubuntu-latest
