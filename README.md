@@ -9,10 +9,9 @@ Acrylicons replaces app icons with photographs of real acrylic paintings by mond
 ## Install
 
 ```sh
-flatpak remote-add --if-not-exists acrylicons https://mondlicht-und-sterne.github.io/acrylicons-flatpak/index.flatpakrepo
-flatpak install acrylicons org.freedesktop.Platform.Icontheme.Acrylicons
+flatpak remote-add --user --if-not-exists acrylicons https://mondlicht-und-sterne.github.io/acrylicons.flatpakrepo
+flatpak install --user acrylicons org.freedesktop.Platform.Icontheme.Acrylicons
 ```
-
 Then select **Acrylicons** as your icon theme in your system settings.
 
 Updates arrive automatically with `flatpak update`.
